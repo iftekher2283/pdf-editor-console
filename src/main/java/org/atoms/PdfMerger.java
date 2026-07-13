@@ -11,12 +11,13 @@ public class PdfMerger {
     public static void main(String[] args) {
 
         String[] pdfFiles = {
-                "/home/mahmud/Office/Personal/Docs/Sajon/Med_Reports/1.pdf",
-                "/home/mahmud/Office/Personal/Docs/Sajon/Med_Reports/2.pdf",
-                "/home/mahmud/Office/Personal/Docs/Sajon/Med_Reports/3.pdf",
+                "/home/mahmud/Office/Personal/Docs/Sajon/Med_Reports/Biopsy.pdf",
+                "/home/mahmud/Office/Personal/Docs/Sajon/Med_Reports/Running prescription.pdf",
+                "/home/mahmud/Office/Personal/Docs/Sajon/Med_Reports/Discharge Summary.pdf",
+                "/home/mahmud/Office/Personal/Docs/Sajon/Med_Reports/Reports_Merged_060726_pages_7-65.pdf",
         };
 
-        String outputPdf = "/home/mahmud/Office/Personal/Docs/Sajon/Med_Reports/Reports_Merged_2_060726.pdf";
+        String outputPdf = "/home/mahmud/Office/Personal/Docs/Sajon/Med_Reports/Reports_Merged_120726.pdf";
 
         try {
             mergePdfs(pdfFiles, outputPdf);
